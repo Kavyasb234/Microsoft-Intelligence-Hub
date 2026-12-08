@@ -1,0 +1,13 @@
+# Stage-X Space Assessment Mapping
+
+| Assessment area | Current implementation | Verified limitation |
+|---|---|---|
+| Company research and data accuracy | Source-linked Microsoft profile, FY2026 financials, seven executive records including Kevin Scott's CTO biography, selected office listings, social profile, and historical relationship examples | Locations and relationships are selected examples; product mentions require review; no COO is listed in the reviewed current executive directory |
+| Web scraping and automation | Repeatable source registry, robots.txt checks, request delay and timeout, raw JSON snapshots, per-source errors, SQLite history, and `python run_pipeline.py` | Saved run 12 fetched 8/8 sources; a separate CLI attempt (run 11) failed 8/8 in the restricted process. The failure was logged without deleting saved pages |
+| AI and data processing | Optional OpenAI structured product and leadership extraction; evidence must appear in the page text and executive profile URLs must match Microsoft links; rule-based fallback; deduplication and coverage reporting | No AI key was configured, so live model processing was not run. Product and executive candidate output remains review-needed |
+| Database and data organization | Existing SQLite preserved; 14 tables with source/raw/run records and foreign keys; table CSV/JSON plus aggregate company, leadership, complete dataset, and data-quality exports | SQLite is suitable for this packaged local project; cloud deployments require the configured persistent disk or a managed database migration |
+| Dashboard and visualizations | Five focused Streamlit sections, sourced links, search and role/category filters, company network, leadership-role chart, financial chart, geographic coverage, downloads, and refresh control | News entries are article links, not full article text; selected office list is not exhaustive |
+| Website and UI/UX | Responsive Streamlit layout, restrained typography and colors, visible refresh button, data-linked tables and interactive Plotly charts | UI was checked in desktop Edge at 1440 px and mobile viewport at 390 px |
+| Deployment, code quality, explanation | Focused tests, setup/methodology/architecture/AI/deployment documentation, Docker and Render configuration, environment template | Render account was not connected; no live deployment URL or GitHub remote exists |
+
+The latest local run of the saved-data processing path processed nine saved raw sources, accepted 53 evidence-backed product records, rejected none for missing evidence, and refreshed the assessment-facing exports. The database also contains a later successful collection history entry for 8/8 configured sources. No AI-provider call was made because no key was configured.

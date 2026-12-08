@@ -1,0 +1,24 @@
+[
+  {
+    "id": 1,
+    "name": "Artificial intelligence",
+    "category": "AI",
+    "source_id": 9,
+    "evidence": "Microsoft creates platforms and tools powered by AI to deliver innovative solutions that meet the evolving needs of our customers. The technology company is committed to making AI available broadly and doing so responsibly, with a mission to empower every person and every organization on the planet to achieve more.",
+    "verification_status": "verified_official",
+    "last_updated_at": null,
+    "source_url": "https://news.microsoft.com/facts-about-microsoft/",
+    "source_collected_at": "2026-12-08T15:23:02.396408+00:00"
+  },
+  {
+    "id": 2,
+    "name": "Cloud computing",
+    "category": "Cloud",
+    "source_id": 8,
+    "evidence": "Microsoft made its entry into cloud computing with Windows Azure, an internet version of Windows that ran from the company’s own data centers. The service became generally available in 2010 and was later renamed Microsoft Azure.",
+    "verification_status": "verified_official",
+    "last_updated_at": null,
+    "source_url": "https://news.microsoft.com/about/",
+    "source_collected_at": "2026-12-08T15:22:58.920234+00:00"
+  }
+]

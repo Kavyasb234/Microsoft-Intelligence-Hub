@@ -1,0 +1,27 @@
+[
+  {
+    "id": 1,
+    "name": "Microsoft Corporation",
+    "founded": 1975,
+    "headquarters": "Redmond, Washington, United States",
+    "industry": "Technology company",
+    "overview": "Microsoft describes itself as a technology company creating platforms and tools for customers. Its stated mission is to empower every person and every organization to achieve more.",
+    "website": "https://www.microsoft.com/",
+    "founders": "Bill Gates; Paul Allen",
+    "source_id": 9,
+    "evidence": "Microsoft creates platforms and tools powered by AI to deliver innovative solutions that meet the evolving needs of our customers. The technology company is committed to making AI available broadly and doing so responsibly, with a mission to empower every person and every organization on the planet to achieve more.\nMicrosoft Corporation\nOne Microsoft Way\nRedmond, WA 98052-7329\n1975\nMicrosoft founded",
+    "verification_status": "verified_official",
+    "founders_source_id": 8,
+    "founders_evidence": "Inspired by the January cover of Popular Electronics magazine, friends Bill Gates and Paul Allen started Microsoft – sometimes Micro-Soft, for microprocessors and software – to develop software for the Altair 8800, an early personal computer.",
+    "employee_count": 223000,
+    "employee_count_period": "As of June 30, 2026",
+    "employee_count_source_id": 2,
+    "employee_count_evidence": "As of June 30, 2026, we employed approximately 223,000 people on a full-time basis, 121,000 in the U.S. and 102,000 internationally. Of the total employees, 89,000 were in operations, including product support and consulting services, datacenter operations, and manufacturing and distribution; 77,000 were in product research and development; 43,000 were in sales and marketing; and 14,000 were in general and administration. Certain employees are subject to collective bargaining agreements.",
+    "source_url": "https://news.microsoft.com/facts-about-microsoft/",
+    "source_collected_at": "2026-12-08T15:23:02.396408+00:00",
+    "founders_source_url": "https://news.microsoft.com/about/",
+    "founders_source_collected_at": "2026-12-08T15:22:58.920234+00:00",
+    "employee_source_url": "https://www.microsoft.com/investor/reports/ar26/",
+    "employee_source_collected_at": "2026-12-08T15:23:08.855864+00:00"
+  }
+]

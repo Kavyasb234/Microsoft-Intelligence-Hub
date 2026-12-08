@@ -1,0 +1,7 @@
+# Architecture
+
+`app.py` renders five focused Streamlit views and calls the shared pipeline and database services. `scraper/website_scraper.py` checks robots.txt, fetches public HTML using Requests and BeautifulSoup, stores raw JSON, and returns status metadata. `run_pipeline.py` and `scraper/pipeline.py` provide repeatable collection and offline reprocessing. `processing/ai_extractor.py` selects optional OpenAI JSON extraction or transparent rule-based fallback; `processing/data_processor.py` deduplicates records and requires evidence in the corresponding source text. `database/` initializes SQLite tables and persists source-linked records.
+
+Flow: source registry → respectful HTTP collection → raw page archive and source metadata → evidence-checked extraction → source-linked candidates and curated facts → Streamlit search, filters, and charts → repeatable CSV/JSON export.
+
+SQLite has 14 tables, including company, people, products, financials, relationships, news, sources, raw_pages, collection_runs, processing_runs, industries, technologies, company_locations, and company_socials. `services/export_service.py` writes one CSV and JSON file for each of 13 assessment-facing tables (the `people` table is exported as `leadership`) plus complete dataset and assessment-named company and leadership files. Evidence-bearing records keep source ids, URLs, verification status, and dates or extraction methods where applicable.

@@ -1,0 +1,20 @@
+{
+  "fields": {
+    "company_overview": true,
+    "industry": true,
+    "products_and_services": true,
+    "headquarters": true,
+    "official_website": true,
+    "founders": true,
+    "leadership": true,
+    "locations": true,
+    "company_network": true,
+    "source_urls": true
+  },
+  "missing_fields": [],
+  "counts": {
+    "leadership": 7,
+    "locations": 7,
+    "relationships": 6
+  }
+}

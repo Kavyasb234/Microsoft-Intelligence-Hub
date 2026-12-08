@@ -1,0 +1,130 @@
+[
+  {
+    "id": 1,
+    "started_at": "2026-12-08T08:49:37.444208+00:00",
+    "finished_at": "2026-12-08T08:49:37.444233+00:00",
+    "method": "Rule-based",
+    "records_processed": 48,
+    "status": "completed"
+  },
+  {
+    "id": 2,
+    "started_at": "2026-12-08T09:10:03.739186+00:00",
+    "finished_at": "2026-12-08T09:10:03.739209+00:00",
+    "method": "Rule-based",
+    "records_processed": 10,
+    "status": "completed"
+  },
+  {
+    "id": 3,
+    "started_at": "2026-12-08T09:26:53.799114+00:00",
+    "finished_at": "2026-12-08T09:26:53.799136+00:00",
+    "method": "Rule-based",
+    "records_processed": 33,
+    "status": "audit_reprocess"
+  },
+  {
+    "id": 4,
+    "started_at": "2026-12-08T09:35:54.651662+00:00",
+    "finished_at": "2026-12-08T09:35:54.651672+00:00",
+    "method": "Rule-based",
+    "records_processed": 33,
+    "status": "verification_reprocess"
+  },
+  {
+    "id": 5,
+    "started_at": "2026-12-08T09:55:49.263761+00:00",
+    "finished_at": "2026-12-08T09:55:49.263794+00:00",
+    "method": "Rule-based",
+    "records_processed": 43,
+    "status": "source_provenance_reprocess"
+  },
+  {
+    "id": 6,
+    "started_at": "2026-12-08T10:35:08.121079+00:00",
+    "finished_at": "2026-12-08T10:35:08.121108+00:00",
+    "method": "Rule-based",
+    "records_processed": 0,
+    "status": "completed"
+  },
+  {
+    "id": 7,
+    "started_at": "2026-12-08T10:37:45.369460+00:00",
+    "finished_at": "2026-12-08T10:37:45.369485+00:00",
+    "method": "Rule-based",
+    "records_processed": 0,
+    "status": "completed"
+  },
+  {
+    "id": 8,
+    "started_at": "2026-12-08T14:30:15.307337+00:00",
+    "finished_at": "2026-12-08T14:30:16.588288+00:00",
+    "method": "Rule-based",
+    "records_processed": 53,
+    "status": "completed"
+  },
+  {
+    "id": 9,
+    "started_at": "2026-12-08T14:44:55.359712+00:00",
+    "finished_at": "2026-12-08T14:44:55.359746+00:00",
+    "method": "Rule-based",
+    "records_processed": 43,
+    "status": "completed"
+  },
+  {
+    "id": 10,
+    "started_at": "2026-12-08T15:08:58.536247+00:00",
+    "finished_at": "2026-12-08T15:08:59.381058+00:00",
+    "method": "Rule-based",
+    "records_processed": 53,
+    "status": "completed"
+  },
+  {
+    "id": 11,
+    "started_at": "2026-12-08T15:11:16.322491+00:00",
+    "finished_at": "2026-12-08T15:11:32.177520+00:00",
+    "method": "Rule-based",
+    "records_processed": 0,
+    "status": "completed"
+  },
+  {
+    "id": 12,
+    "started_at": "2026-12-08T15:11:14.465440+00:00",
+    "finished_at": "2026-12-08T15:11:55.065474+00:00",
+    "method": "Rule-based",
+    "records_processed": 112,
+    "status": "completed"
+  },
+  {
+    "id": 13,
+    "started_at": "2026-12-08T15:12:08.734505+00:00",
+    "finished_at": "2026-12-08T15:12:09.547668+00:00",
+    "method": "Rule-based",
+    "records_processed": 53,
+    "status": "completed"
+  },
+  {
+    "id": 14,
+    "started_at": "2026-12-08T15:22:52.959639+00:00",
+    "finished_at": "2026-12-08T15:23:28.826673+00:00",
+    "method": "Rule-based",
+    "records_processed": 113,
+    "status": "completed"
+  },
+  {
+    "id": 15,
+    "started_at": "2026-12-08T15:36:12.777568+00:00",
+    "finished_at": "2026-12-08T15:36:13.444069+00:00",
+    "method": "Rule-based",
+    "records_processed": 54,
+    "status": "completed"
+  },
+  {
+    "id": 16,
+    "started_at": "2026-12-08T15:37:25.943900+00:00",
+    "finished_at": "2026-12-08T15:37:26.884936+00:00",
+    "method": "Rule-based",
+    "records_processed": 54,
+    "status": "completed"
+  }
+]

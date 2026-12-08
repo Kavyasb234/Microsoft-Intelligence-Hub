@@ -1,0 +1,19 @@
+﻿id,url,title,domain,source_type,official,collected_at,status,error,content_hash
+1,https://news.microsoft.com/source/leadership/,Leadership - Source,microsoft.com,leadership,1,2026-12-08T15:23:05.698094+00:00,success,,d57dadb4a9f9e1137e694e6072ba27919b932731d1d5ec919b0cd7b0384b5fae
+2,https://www.microsoft.com/investor/reports/ar26/,Microsoft 2026 Annual Report,microsoft.com,financial,1,2026-12-08T15:23:08.855864+00:00,success,,2a69cce40cce652225d2984f11dd6672bf5e154ca2609e74c41a1fd2c08b6337
+3,https://www.microsoft.com/en-us/microsoft-cloud,Microsoft AI - Business Solutions and Tools,microsoft.com,products,1,2026-12-08T15:23:13.645159+00:00,success,,0af8e4250e4f00ea56910a7f96595b9808450c67a1169e332255890cf1e995d6
+4,https://www.microsoft.com/en-us/about,Our Mission and Values | About Microsoft,www.microsoft.com,company,1,2026-12-08T15:22:52.959902+00:00,success,,ec58151159f93650c3589d9d0fc79dc7688c1a6be11809ab6f6840356a783a27
+5,https://www.microsoft.com/investor/reports/ar25/,Microsoft 2025 Annual Report,www.microsoft.com,financial,1,2026-12-08T08:47:00.251618+00:00,success,,41275137d293e548251b135629a973faf5adc83ca28980843bb70c252392ec71
+6,https://news.microsoft.com/,Microsoft Source,news.microsoft.com,news,1,2026-12-08T15:23:20.221227+00:00,success,,efd65e34e6abab46daffef58b0c45a554f0d83445df97fc031229869cb0275e2
+7,https://learn.microsoft.com/en-us/,Microsoft Learn: Build with answers in reach,learn.microsoft.com,products,1,2026-12-08T15:23:23.745428+00:00,success,,067ad7542a25de7d5e35468e68563246caabf3d7c06fbfb8c7660c60414c5e1e
+8,https://news.microsoft.com/about/,About Microsoft - Stories,microsoft.com,company_history,1,2026-12-08T15:22:58.920234+00:00,success,,fdf2e1b322390a6e5ff412c995e2bcdeefba4dde4465c955d88bf100515800eb
+9,https://news.microsoft.com/facts-about-microsoft/,Facts About Microsoft - Stories,microsoft.com,company_profile,1,2026-12-08T15:23:02.396408+00:00,success,,dfef099bcb10a18a6e45040a70400493668e8d73e697434b6a7b907d00c65b9c
+10,https://www.linkedin.com/company/microsoft/,Microsoft on LinkedIn,www.linkedin.com,company_social,1,2026-12-08T13:24:51.952805+00:00,curated_reference,,
+11,https://www.microsoft.com/en-us/about/office-locations,Microsoft office locations,www.microsoft.com,company_locations,1,2026-12-08T13:24:51.955128+00:00,curated_reference,,
+12,https://news.microsoft.com/source/exec/satya-nadella/,Satya Nadella biography,news.microsoft.com,leadership_profile,1,2026-12-08T13:24:51.955252+00:00,curated_reference,,
+13,https://news.microsoft.com/source/exec/amy-hood/,Amy Hood biography,news.microsoft.com,leadership_profile,1,2026-12-08T13:24:51.956575+00:00,curated_reference,,
+14,https://news.microsoft.com/source/exec/brad-smith/,Brad Smith biography,news.microsoft.com,leadership_profile,1,2026-12-08T13:24:51.956692+00:00,curated_reference,,
+15,https://news.microsoft.com/source/exec/judson-althoff/,Judson Althoff biography,news.microsoft.com,leadership_profile,1,2026-12-08T13:24:51.956763+00:00,curated_reference,,
+16,https://news.microsoft.com/source/exec/takeshi-numoto/,Takeshi Numoto biography,news.microsoft.com,leadership_profile,1,2026-12-08T13:24:51.956812+00:00,curated_reference,,
+17,https://news.microsoft.com/source/exec/amy-coleman/,Amy Coleman biography,news.microsoft.com,leadership_profile,1,2026-12-08T13:24:51.956846+00:00,curated_reference,,
+18,https://news.microsoft.com/source/exec/kevin-scott/,Kevin Scott biography,news.microsoft.com,leadership_profile,1,2026-12-08T14:30:15.242796+00:00,curated_reference,,

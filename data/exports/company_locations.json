@@ -1,0 +1,93 @@
+[
+  {
+    "id": 1,
+    "name": "Redmond, Washington",
+    "location_type": "Global headquarters",
+    "country": "United States",
+    "region": "Washington",
+    "source_id": 11,
+    "verification_status": "verified_official",
+    "evidence": "Microsoft identifies Redmond, Washington as its global headquarters.",
+    "last_updated_at": null,
+    "source_url": "https://www.microsoft.com/en-us/about/office-locations",
+    "source_collected_at": "2026-12-08T13:24:51.955128+00:00"
+  },
+  {
+    "id": 2,
+    "name": "North Sydney, New South Wales",
+    "location_type": "Office listing",
+    "country": "Australia",
+    "region": "New South Wales",
+    "source_id": 10,
+    "verification_status": "verified_official",
+    "evidence": "Microsoft company profile lists an office at North Sydney, NSW 2060, Australia.",
+    "last_updated_at": null,
+    "source_url": "https://www.linkedin.com/company/microsoft/",
+    "source_collected_at": "2026-12-08T13:24:51.952805+00:00"
+  },
+  {
+    "id": 3,
+    "name": "Mississauga, Ontario",
+    "location_type": "Office listing",
+    "country": "Canada",
+    "region": "Ontario",
+    "source_id": 10,
+    "verification_status": "verified_official",
+    "evidence": "Microsoft company profile lists an office at Mississauga, Ontario L5N 8L9, Canada.",
+    "last_updated_at": null,
+    "source_url": "https://www.linkedin.com/company/microsoft/",
+    "source_collected_at": "2026-12-08T13:24:51.952805+00:00"
+  },
+  {
+    "id": 4,
+    "name": "Issy-les-Moulineaux, Île-de-France",
+    "location_type": "Office listing",
+    "country": "France",
+    "region": "Île-de-France",
+    "source_id": 10,
+    "verification_status": "verified_official",
+    "evidence": "Microsoft company profile lists an office in Issy-les-Moulineaux, Île-de-France, France.",
+    "last_updated_at": null,
+    "source_url": "https://www.linkedin.com/company/microsoft/",
+    "source_collected_at": "2026-12-08T13:24:51.952805+00:00"
+  },
+  {
+    "id": 5,
+    "name": "München, Bavaria",
+    "location_type": "Office listing",
+    "country": "Germany",
+    "region": "Bavaria",
+    "source_id": 10,
+    "verification_status": "verified_official",
+    "evidence": "Microsoft company profile lists an office in München, Germany.",
+    "last_updated_at": null,
+    "source_url": "https://www.linkedin.com/company/microsoft/",
+    "source_collected_at": "2026-12-08T13:24:51.952805+00:00"
+  },
+  {
+    "id": 6,
+    "name": "Minato-ku, Tokyo",
+    "location_type": "Office listing",
+    "country": "Japan",
+    "region": "Tokyo",
+    "source_id": 10,
+    "verification_status": "verified_official",
+    "evidence": "Microsoft company profile lists an office in Minato-ku, Tokyo, Japan.",
+    "last_updated_at": null,
+    "source_url": "https://www.linkedin.com/company/microsoft/",
+    "source_collected_at": "2026-12-08T13:24:51.952805+00:00"
+  },
+  {
+    "id": 7,
+    "name": "Reading, Berkshire",
+    "location_type": "Office listing",
+    "country": "United Kingdom",
+    "region": "Berkshire",
+    "source_id": 10,
+    "verification_status": "verified_official",
+    "evidence": "Microsoft company profile lists an office in Reading, Berkshire, United Kingdom.",
+    "last_updated_at": null,
+    "source_url": "https://www.linkedin.com/company/microsoft/",
+    "source_collected_at": "2026-12-08T13:24:51.952805+00:00"
+  }
+]

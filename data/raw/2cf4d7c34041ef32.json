@@ -1,0 +1,18 @@
+{
+  "url": "https://news.microsoft.com/source/leadership/",
+  "domain": "news.microsoft.com",
+  "status": "success",
+  "collected_at": "2026-12-08T15:55:49.990342+00:00",
+  "title": "",
+  "text": "Satya Nadella\nChairman and Chief Executive Officer\nNot an executive",
+  "error": null,
+  "links": [],
+  "executive_links": [
+    {
+      "name": "Satya Nadella",
+      "url": "https://news.microsoft.com/source/exec/satya-nadella/",
+      "context": "Satya Nadella Chairman and Chief Executive Officer"
+    }
+  ],
+  "http_status": 200
+}

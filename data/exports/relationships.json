@@ -1,0 +1,74 @@
+[
+  {
+    "id": 1,
+    "entity": "Activision Blizzard",
+    "relationship_type": "Acquisition",
+    "description": "Microsoft acquired Activision Blizzard, to accelerate growth in its gaming business across mobile, PC, console and cloud.",
+    "source_id": 8,
+    "evidence": "Microsoft completes acquisition of Activision Blizzard\nOctober 13, 2023\nMicrosoft acquired Activision Blizzard, to accelerate growth in its gaming business across mobile, PC, console and cloud.",
+    "verification_status": "verified_official",
+    "last_updated_at": null,
+    "source_url": "https://news.microsoft.com/about/",
+    "source_collected_at": "2026-12-08T15:22:58.920234+00:00"
+  },
+  {
+    "id": 2,
+    "entity": "Nuance",
+    "relationship_type": "Acquisition",
+    "description": "Microsoft acquired Nuance, a leader in conversational AI and ambient intelligence, driven by a shared vision to build outcomes-based AI.",
+    "source_id": 8,
+    "evidence": "Microsoft completes acquisition of Nuance\nMarch 4, 2022\nMicrosoft acquired Nuance, a leader in conversational AI and ambient intelligence, driven by a shared vision to build outcomes-based AI.",
+    "verification_status": "verified_official",
+    "last_updated_at": null,
+    "source_url": "https://news.microsoft.com/about/",
+    "source_collected_at": "2026-12-08T15:22:58.920234+00:00"
+  },
+  {
+    "id": 3,
+    "entity": "GitHub",
+    "relationship_type": "Acquisition",
+    "description": "Microsoft acquired GitHub, a popular code-repository service used by many developers and large companies, for $7.5 billion in stock.",
+    "source_id": 8,
+    "evidence": "Microsoft acquires GitHub\nJune 4, 2018\nMicrosoft acquired GitHub, a popular code-repository service used by many developers and large companies, for $7.5 billion in stock.",
+    "verification_status": "verified_official",
+    "last_updated_at": null,
+    "source_url": "https://news.microsoft.com/about/",
+    "source_collected_at": "2026-12-08T15:22:58.920234+00:00"
+  },
+  {
+    "id": 4,
+    "entity": "LinkedIn",
+    "relationship_type": "Acquisition",
+    "description": "Microsoft’s $26.2-billion acquisition of LinkedIn aimed to grow the professional networking site and integrate it with Microsoft’s enterprise software, such as Office 365.",
+    "source_id": 8,
+    "evidence": "Microsoft buys LinkedIn\nDecember 8, 2016\nMicrosoft’s $26.2-billion acquisition of LinkedIn aimed to grow the professional networking site and integrate it with Microsoft’s enterprise software, such as Office 365.",
+    "verification_status": "verified_official",
+    "last_updated_at": null,
+    "source_url": "https://news.microsoft.com/about/",
+    "source_collected_at": "2026-12-08T15:22:58.920234+00:00"
+  },
+  {
+    "id": 5,
+    "entity": "Mojang / Minecraft",
+    "relationship_type": "Acquisition",
+    "description": "Microsoft’s $2.5-billion purchase of “Minecraft” brought the wildly popular block-building and adventure game to new players across multiple platforms.",
+    "source_id": 8,
+    "evidence": "Microsoft purchases ‘Minecraft’\nSeptember 15, 2014\nMicrosoft’s $2.5-billion purchase of “Minecraft” brought the wildly popular block-building and adventure game to new players across multiple platforms.",
+    "verification_status": "verified_official",
+    "last_updated_at": null,
+    "source_url": "https://news.microsoft.com/about/",
+    "source_collected_at": "2026-12-08T15:22:58.920234+00:00"
+  },
+  {
+    "id": 6,
+    "entity": "OpenAI",
+    "relationship_type": "Historical strategic partnership",
+    "description": "The partnership was formed on a foundation of shared ideals and a drive to advance the state-of-the-art in AI with more ambition than anyone else, and to do so with responsibility, safety and trust as paramount values.",
+    "source_id": 8,
+    "evidence": "OpenAI and Microsoft form exclusive computing partnership\nJuly 22, 2019\nThe partnership was formed on a foundation of shared ideals and a drive to advance the state-of-the-art in AI with more ambition than anyone else, and to do so with responsibility, safety and trust as paramount values.",
+    "verification_status": "verified_official",
+    "last_updated_at": null,
+    "source_url": "https://news.microsoft.com/about/",
+    "source_collected_at": "2026-12-08T15:22:58.920234+00:00"
+  }
+]

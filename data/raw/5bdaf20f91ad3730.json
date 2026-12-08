@@ -1,0 +1,12 @@
+{
+  "url": "https://learn.microsoft.com/en-us/",
+  "domain": "learn.microsoft.com",
+  "status": "success",
+  "collected_at": "2026-12-08T15:23:23.745428+00:00",
+  "title": "Microsoft Learn: Build with answers in reach",
+  "text": "Build with answers in reach\nDive into official documentation, practical answers, and expert guidance for working and troubleshooting with Microsoft.\nSearch\nPopular technical resources and training\nDiscover AI, Azure, and Copilot essentials\nDevelop knowledge and skills faster with the latest resources and expert insights.\nArtificial Intelligence\nAzure\nMicrosoft Copilot\nBrowse all product documentation\nTake in-demand training\nAdvance your technical career with training and verified credentials.\nMicrosoft Azure Fundamentals\nFundamentals of Generative AI\nMicrosoft Azure Fundamentals: Describe cloud concepts\nBrowse all training\nAdditional resources\nAsk our developer community tech questions or gain applied skills and verified certifications.\nAsk a question\nJoin our Q&A tech community to ask questions, share knowledge, and learn together.\nEarn credentials\nExplore credentials including real-world, scenario-based skills and verified, industry-recognized credentials.\nGet student certifications\nStand out to hiring managers with a Microsoft Certification and take exams at a discounted student price.\nGet started with Microsoft Learn MCP Server\nCreate a custom agent that uses Learn MCP Server to answer all its users' questions with trusted Microsoft documentation.\nStart building",
+  "error": null,
+  "links": [],
+  "executive_links": [],
+  "http_status": 200
+}

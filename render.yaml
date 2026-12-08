@@ -1,0 +1,21 @@
+services:
+  - type: web
+    name: microsoft-intelligence-hub
+    runtime: docker
+    plan: starter
+    healthCheckPath: /_stcore/health
+    disk:
+      name: microsoft-intelligence-data
+      mountPath: /var/data
+      sizeGB: 1
+    envVars:
+      - key: PORT
+        value: "10000"
+      - key: DATABASE_PATH
+        value: /var/data/intelligence_hub.db
+      - key: SCRAPE_DELAY_SECONDS
+        value: "1.5"
+      - key: REQUEST_TIMEOUT_SECONDS
+        value: "20"
+      - key: AI_PROVIDER
+        value: ""
